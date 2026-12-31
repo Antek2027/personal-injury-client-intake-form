@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://antek2027.github.io/personal-injury-client-intake-form/sitemap.xml
